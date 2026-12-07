@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="K97" info="K97 A tartós befektetésből származó jövedelemről a kifizető által teljesítendő adatszolgáltatás" mainDocumentId="K97A" major="2" minor="0" mukodesiMod="NORMAL" name="K97 kötegelt nyomtatvány" templateType="multi" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Adatszolgáltatás a tartós befektetésből származó jövedelemről" webName="K97" webOnell="false">
+    <Form id="K97A" name="K97A" webDefaultLength="4" webInfo="Adatszolgáltatás a tartós befektetésből származó jövedelemről" webName="K97A">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="K97A_G_120002.html" fgroupType="NORMAL" id="120002" name="Adatszolgáltató adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Adószám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoszam" webLength="4" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C003A" label="Jogelőd adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="jogelod_adoszam" webLength="4" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG1_G1_I1_IG3">
+                        <Field id="0A0001C004A" label="Név" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="nev" webLength="12" wId="FG1_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="K97A_G_120004.html" fgroupType="NORMAL" id="120004" name="Ügyintéző adatai" wId="FG2">
+            <Fid>0A0001C005A</Fid>
+            <Fid>0A0001C006A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001C005A" label="Ügyintéző neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_neve" webLength="8" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001C006A" label="telefonszáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_telefonszama" webLength="4" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="K97A_G_120005.html" fgroupType="NORMAL" id="120005" name="Adatszolgáltatás jellemzői" wId="FG3">
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D003A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001D004A</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH1">
+                        <Field id="0A0001D001A" label="Adatszolgáltatás éve" labelGrid="3" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adatszolg_eve" webLength="1" wId="FG3_G1_I1_IGH1_F1" calculated="false" default="false" irids="3" mask="####" maxLength="4" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="true" grid="3" type="INLINE_GROUP_HORIZONTAL">
+                        <Field id="120008" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="3" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH3">
+                        <Field id="0A0001D003A" label="Az adatszolgáltatást soron kívül teljesíti" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="adatszolg_soron_kivul" webLength="1" wId="FG3_G1_I1_IGH3_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G2">
+                <Layout type="INLINE" wId="FG3_G2_I1">
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G2_I1_IGH1">
+                        <Field id="0A0001D002A" label="Adatszolgáltatás jellege" labelGrid="3" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="adatszolg_jellege" webLength="1" wId="FG3_G2_I1_IGH1_F1" calculated="false" default="false" dynList="false" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="true" grid="1" type="INLINE_GROUP_HORIZONTAL">
+                        <Field id="120010" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G2_I1_IGH3">
+                        <Field id="0A0001C002A" label="Hibásnak minősített adatszolgáltatás vonalkódja" labelGrid="5" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vonalkod" webLength="2" wId="FG3_G2_I1_IGH3_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG3_H3">
+                <Field id="0A0001D004A" label="Az adatszolgáltatásban érintett magánszemélyek száma" labelGrid="5" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="maganszemelyek_szama" webLength="1" wId="FG3_H3_F1" calculated="true" default="false" irids="3" mask="#######" maxLength="7" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="K97A_M_120001.html" id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120004</FieldGroupId>
+                    <FieldGroupId>120005</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="fatalerror">
+            <CalcId>101000</CalcId>
+            <Msg>Ugyanazon magánszemélyről/társasházról csak egy részbizonylat tölthető ki. (Hibakód=&lt;M043&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>101001</CalcId>
+            <Msg>A számított mezők kezelése ki van kapcsolva. Kérjük, hogy a képernyő bal oldalán található "Kitöltő beállításai" menüpontban kattintsa be, hogy a program kezelje a számított mezőket.  (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="error">
+            <CalcId>101002</CalcId>
+            <Msg>A főbizonylathoz legalább egy magánszemélyre vonatkozó részbizonylat kitöltése kötelező! (Hibakód=&lt;M027&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>101003</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>9</CalcId>
+            <Msg>Az adatszolgáltató adószáma kötelezően kitöltendő! (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>10</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;937593/a003&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>11</CalcId>
+            <CalcId>14</CalcId>
+            <Msg>Az adatszolgáltató adószáma és a jogelőd adószáma nem lehet azonos. (Hibakód=&lt;M016&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>60</CalcId>
+            <Msg>A hibásnak minősített adatszolgáltatás vonalkódja helytelen. (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="warning">
+            <CalcId>61</CalcId>
+            <Msg>A hibásnak minősített adatszolgáltatás vonalkódját abban az esetben kell kitölteni, ha felhívást kapott a NAV-tól az adatszolgáltatás javítására! (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>12</CalcId>
+            <Msg>Csak akkor tölthető ki a jogelőd adószáma, ha az adatszolgáltató adószámát is megadja. (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>13</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be.  (Hibakód=&lt;937625/q002&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>33</CalcId>
+            <CalcId>75</CalcId>
+            <CalcId>53</CalcId>
+            <CalcId>76</CalcId>
+            <CalcId>56</CalcId>
+            <CalcId>77</CalcId>
+            <Msg>A beírt adat nem kezdődhet szóközzel. (Hibakód=&lt;M032&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>34</CalcId>
+            <Msg>Az adatszolgáltató neve kötelezően kitöltendő! (Hibakód=&lt;M013&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="warning">
+            <CalcId>54</CalcId>
+            <CalcId>57</CalcId>
+            <Msg>Kérjük, töltse ki az ügyintéző nevét és telefonszámát! (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="warning">
+            <CalcId>55</CalcId>
+            <CalcId>59</CalcId>
+            <Msg>Kérjük, adja meg az ügyintéző nevét és elérhetőségét! (Hibakód=&lt;M031&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>71</CalcId>
+            <CalcId>72</CalcId>
+            <Msg>Az adatszolgáltatás évét kötelező kitölteni. A legkorábbi beírható dátum 2022. Az adatszolgáltatás éve nem lehet későbbi a benyújtás időpontját megelőző évnél (kivéve soronkívüli adatszolgáltatás esetén). Ha 2022-től korábbi évre kíván adatszolgáltatást teljesíteni, használja az évszámos nyomtatványokat, pl. 21K97. (Hibakód=&lt;M030&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>6</CalcId>
+            <CalcId>7</CalcId>
+            <Msg>Ha valamelyik részbizonylaton bejelölte, hogy az adatszolgáltatás helyesbítésnek minősül, akkor a főbizonylaton és a többi részbizonylaton is jelölnie kell. (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>70</CalcId>
+            <Msg>Ha helyesbítő adatszolgáltatást nyújt be (a Főbizonylaton az adatszolgáltatás jellegénél helyesbítést jelölt), akkor mindegyik részbizonylaton jelölnie kell, hogy az adatszolgáltatás helyesbítésnek minősül. (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>73</CalcId>
+            <Msg>Az adatszolgáltatás éve kötelezően kitöltendő. Soronkívüli adatszolgáltatás esetén a benyújtás évét kell beírni. (Hibakód=&lt;M033&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="warning">
+            <CalcId>8</CalcId>
+            <Msg>A soronkívüliség csak akkor jelölhető, ha az adatszolgáltatás évéhez az idei (jelenlegi) évet tünteti fel! (Hibakód=&lt;M029&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>5</CalcId>
+            <Msg>Az érintett magánszemélyek száma megegyezik a kitöltött részbizonylatok számával. (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>74</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1093299/w010&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120004</SearchFieldGroupId>
+        <SearchFieldGroupId>120005</SearchFieldGroupId>
+        <ValuesList id="17636734" index="1">
+            <List>H=Helyesbítés</List>
+            <Value>H</Value>
+        </ValuesList>
+    </Form>
+    <Form id="K97M" name="K97M" webDefaultLength="4" webInfo="Adatszolgáltatás a tartós befektetésből származó jövedelemről" webName="K97M">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <DynGroup chainId="120012">
+            <ButtonText name="add" value="900000"/>
+            <ButtonText name="remove" value="900001"/>
+            <ButtonText name="next" value="900002"/>
+            <ButtonText name="prev" value="900003"/>
+        </DynGroup>
+        <DynamicStructure id="120013" maxCount="99">
+            <PartIndex fgId="120013" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="K97M_G_120002.html" fgroupType="NORMAL" id="120002" name="Magánszemély adatai" wId="FG1">
+            <Fid>0A0001C005A</Fid>
+            <Fid>0A0001C006A</Fid>
+            <Fid>0A0001C007A</Fid>
+            <Fid>0A0001C008A</Fid>
+            <Fid>0A0001C009A</Fid>
+            <Fid>0A0001C010A</Fid>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG1_V1">
+                <Field id="0A0001C005A" label="Adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoazonosito_jel" webLength="4" wId="FG1_V1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G2">
+                <Layout type="INLINE" wId="FG1_G2_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G2_I1_IG1">
+                        <Field id="0A0001C006A" label="Titulus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="titulus" webLength="2" wId="FG1_G2_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="8" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1,2" matrixId="egyseges_titulus" maxLength="20" metaType="1" validation="false"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG1_G2_I1_IG2">
+                        <Field id="0A0001C007A" label="Családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vnev" webLength="5" wId="FG1_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG1_G2_I1_IG3">
+                        <Field id="0A0001C008A" label="utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="knev" webLength="5" wId="FG1_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG1_H3">
+                <Field id="0A0001C009A" label="Társasház / bizalmi vagyonkezelő / magánalapítvány adószáma" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoszam" webLength="3" wId="FG1_H3_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG1_H4">
+                <Field id="0A0001C010A" label="Elnevezése" labelGrid="2" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="társ_elnevezése" webLength="10" wId="FG1_H4_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="K97M_G_120003.html" fgroupType="NORMAL" id="120003" name="Adatszolgáltatás jellemzői" wId="FG2">
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Layout type="HORIZONTAL" wId="FG2_H1">
+                <Field id="0A0001D001A" label="Jelölje &quot;H&quot; betűvel, ha az adatszolgáltatása adózói javításnak (helyesbítésnek) minősül!" labelGrid="10" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="helyesbites" webLength="1" wId="FG2_H1_F1" calculated="false" default="false" dynList="false" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H2">
+                <Field id="0A0001D002A" label="Jelölje &quot;T&quot; betűvel, ha a magánszeméllyel kapcsolatosan adatszolgáltatási kötelezettség nem terhelte!" labelGrid="10" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="torles" webLength="1" wId="FG2_H2_F1" calculated="false" default="false" dynList="false" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="3"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120015" name="Adatszolgáltató adatai (rejtett)" wId="FG3">
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001C004A</Fid>
+        </FieldGroup>
+        <FieldGroup chainId="120012" chainView="VERTICAL" defaultGroup="true" index="2" maxCount="99" nextId="120013" toggleSwitch="false" type="DYNAMIC" webHelp="K97M_G_120013.html" fgroupType="NORMAL" id="120013" name="Befektetés adatai" wId="FG4">
+            <Fid>0BXXXXC0001BA</Fid>
+            <Fid>0BXXXXC0002BA</Fid>
+            <Fid>0BXXXXC0003BA</Fid>
+            <Fid>0BXXXXC0004BA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="HORIZONTAL" wId="FG4_H1">
+                <Field id="0BXXXXC0001BA" label="A tartós befektetés jellege" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[01]B1" webLength="2" wId="FG4_H1_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H2">
+                <Field id="0BXXXXC0002BA" label="A tartós lekötés időpontja" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B2" webLength="2" wId="FG4_H2_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H3">
+                <Field id="0BXXXXC0003BA" label="A tartós lekötés megszűnésének / megszakításának időpontja" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B3" webLength="2" wId="FG4_H3_F1" calculated="false" default="false" irids="3" mask="####-##-##" maxLength="8" metaType="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H4">
+                <Field id="0BXXXXC0004BA" label="A tartós befektetésből származó jövedelem" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B4" webLength="3" wId="FG4_H4_F1" calculated="false" default="false" irids="3" mask="!forint" maxLength="11" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Languages>
+            <LanguageCode>HU</LanguageCode>
+            <Language default="true" value="HU">
+                <Text id="900000" value="Új befektetés"/>
+                <Text id="900001" value="Befektetés törlése"/>
+                <Text id="900002" value="Következő befektetés"/>
+                <Text id="900003" value="Előző befektetés"/>
+            </Language>
+        </Languages>
+        <Matrix name="egyseges_titulus">
+            <Value>Dr.=Doktor</Value>
+            <Value>Dr.Dr.=Doktor Doktor</Value>
+            <Value>Id.=Idősb</Value>
+            <Value>Id.Dr.=Idősb. Doktor</Value>
+            <Value>Ifj.=Ifjabb</Value>
+            <Value>Ifj.Dr.=Ifjabb Doktor</Value>
+            <Value>Özv.=Özvegy</Value>
+            <Value>Özv.Dr.=Özvegy Doktor</Value>
+            <Value>Prof.=Professzor</Value>
+            <Value>Dr.Pr.=Doktor Professzor</Value>
+            <Value>Pr.Dr.=Professzor Doktor</Value>
+            <Value>Dr.Habil.=Habilitált Doktor</Value>
+        </Matrix>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="K97M_M_120001.html" id="120001" leaf="true" name="Magánszemélyenkénti összesítő" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120003</FieldGroupId>
+                    <FieldGroupId>120013</FieldGroupId>
+                    <FieldGroupId>120015</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>311</CalcId>
+            <Msg>false (Hibakód=&lt;311/&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>101004</CalcId>
+            <CalcId>299</CalcId>
+            <CalcId>295</CalcId>
+            <Msg>A magánszemély adóazonosító jelét, családi és utónevét együttesen kell kitölteni. (Hibakód=&lt;M102&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>101005</CalcId>
+            <CalcId>301</CalcId>
+            <CalcId>305</CalcId>
+            <Msg>A magánszemély adóazonosító jele és a társasház/bizalmi vagyonkezelő/magánalapítvány adószáma közül az egyik kötelezően kitöltendő, és csak az egyik lehet kitöltött. (Hibakód=&lt;M132&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>101006</CalcId>
+            <Msg>A befektetés adatait kötelező kitölteni!  (Hibakód=&lt;M121&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>101007</CalcId>
+            <CalcId>101008</CalcId>
+            <Msg>[Nyomtatvány] [KM] Az A lapon és a magánszemélyenkénti összesítő lapon (M) az adatszolgáltató adószámának és nevének meg kell egyeznie. Eltérés esetén fel kell venni a kapcsolatot az adatszolgáltatás benyújtójával, hogy az adatszolgáltatást az A lapon vagy az M lapon feltüntetett adatszolgáltatóra akarta-e benyújtani. (Hibakód=&lt;1093341/M100&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>101009</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="7" msgLevel="warning">
+            <CalcId>276</CalcId>
+            <Msg>[KM][M-01 lap] A lap akkor nyílik meg, ha az M lap lap (B) blokkjában együttesen nem jelöltek a helyesbítés (H) és törlés (T) mezők. (Hibakód=&lt;937892/M123(Hibakód=&lt;m006&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>226</CalcId>
+            <CalcId>227</CalcId>
+            <Msg>[KM] Az A lapon és az M lapokon az adatszolgáltató adószámának és nevének meg kell egyeznie. (Hibakód=&lt;1093340/M101&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>306</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;937742/a003&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>292</CalcId>
+            <CalcId>231</CalcId>
+            <CalcId>233</CalcId>
+            <CalcId>297</CalcId>
+            <Msg>A beírt adatok nem kezdődhetnek szóközzel. (Hibakód=&lt;M122&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>229</CalcId>
+            <Msg>[KM] Hibás a magánszemély adóazonosító jele. (Hibakód=&lt;937894/M125&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>307</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;937846/b002&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>237</CalcId>
+            <Msg>Hibás a társasház / bizalmi vagyonkezelő / magánalapítvány adószáma! (Hibakód=&lt;M127&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>317</CalcId>
+            <CalcId>296</CalcId>
+            <Msg>A társasház / bizalmi vagyonkezelő / magánalapítvány adószámát és elnevezését együttesen kell kitölteni. (Hibakód=&lt;M103&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>280</CalcId>
+            <Msg>Az adatszolgáltató és a társasház / bizalmi vagyonkezelő / magánalapítvány adószáma nem egyezhet meg! (Hibakód=&lt;M128&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>308</CalcId>
+            <Msg>[KM][M-01 lap] Törlés (T) esetén a helyesbítést is jelölni kell H betűvel. (Hibakód=&lt;937888/M119&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>275</CalcId>
+            <Msg>Ha T betűvel (törléssel) jelölte, hogy a magánszeméllyel kapcsolatosan nem terhelte adatszolgáltatási kötelezettség, akkor a befektetés adatai nem tölthetők ki! (Hibakód=&lt;M124&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>316</CalcId>
+            <Msg>Ha T betűvel (törléssel) jelölte, hogy a magánszeméllyel kapcsolatosan nem terhelte adatszolgáltatási kötelezettség, akkor H betűvel jelölnie kell azt is, hogy az adatszolgáltatás helyesbítésnek minősül! (Hibakód=&lt;M116&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>281</CalcId>
+            <CalcId>318</CalcId>
+            <Msg>A tartós befektetés jellege 1-es, ha ellenőrzött tőkepiaci ügyletben, pénzügyi eszközre (például: állampapír, befektetési jegy) vonatkozik a tartós befektetési szerződés, amelynek a befektetési hozama egyébként kamatjövedelemnek minősülne vagy 2-es, ha kamatozó bankbetétben (ideértve a fizetési számlán történő elkülönítést is), takarékbetétben, forintban történő elhelyezésre vonatkozik a tartós befektetési szerződés.  (Hibakód=&lt;M114&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>291</CalcId>
+            <Msg>A tartós lekötés időpontja nem lehet korábbi 2013. január 1-nél és nem lehet későbbi az adatszolgáltatás événél! (Hibakód=&lt;M111&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>287</CalcId>
+            <Msg>A tartós lekötés időpontjának korábbinak kell lennie a tartós lekötés megszűnésének / megszakításának időpontjánál. (Hibakód=&lt;M118&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>288</CalcId>
+            <Msg>A tartós lekötés megszűnésének / megszakításának időpontja csak az adatszolgáltatás évével megegyező dátum lehet! (Hibakód=&lt;M112&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>283</CalcId>
+            <Msg>A tartós befektetés jellegét, a tartós lekötés időpontját, megszűnésének / megszakításának időpontját és a tartós befeketetésből származó jövedelmet kötelező kitölteni!  (Hibakód=&lt;M113&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>284</CalcId>
+            <Msg>Csak akkor rögzíthető új befektetés, ha az előző befektetés adatait kitöltötte! Ha tévesen rögzített új befektetést, akkor kattintson a "Befektetés törlésére"! (Hibakód=&lt;M129&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="warning">
+            <CalcId>286</CalcId>
+            <Msg>Az összeget forintban kell feltüntetni. Kérjük, ellenőrizze a beírt összeg helyességét! (Hibakód=&lt;M131&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="error">
+            <CalcId>282</CalcId>
+            <Msg>[KM][M-01 lap] A dinamikus lapokat folyamatos sorszámozással kell ellátni. (Hibakód=&lt;937885/M115&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <SearchFieldGroupId>120015</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <ValuesList id="2304" index="2">
+            <List>H</List>
+            <Value>H</Value>
+        </ValuesList>
+        <ValuesList id="2688" index="3">
+            <List>T</List>
+            <Value>T</Value>
+        </ValuesList>
+        <ValuesList id="-1287910182" index="4">
+            <List>1=Ha ellenőrzött tőkepiaci ügyletben, pénzügyi eszközre (pl. állampapír, befektetési jegy) vonatkozik a tartós befektetési szerződés, amelynek a befektetési hozama egyébként kamatjövedelemnek minősülne</List>
+            <List>2=Ha kamatozó bankbetétben (ideértve a fizetési számlán történő elkülönítést is), takarékbetétben, forintban történő elhelyezésre vonatkozik a tartós befektetési szerződés</List>
+            <Value>1</Value>
+            <Value>2</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
